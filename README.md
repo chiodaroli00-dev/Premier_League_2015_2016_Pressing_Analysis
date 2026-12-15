@@ -52,7 +52,7 @@ The two teams were selected for the spatial comparision because they emody two d
 
 ### 3. Transition Threat from High Turnovers
 
-![Quality of Offensive Transitions from High Turnovers](pl_high_turnovers_npxg(2).png)
+![Quality of Offensive Transitions from High Turnovers](pl_high_turnovers_npxg.png)
 
 Pressing volume alone is incomplete without evaluating the shot quality created against an unsettled defense:
 
