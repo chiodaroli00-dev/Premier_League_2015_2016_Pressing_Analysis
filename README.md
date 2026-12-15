@@ -19,3 +19,61 @@ This analysis evaluates the playing models of all 20 Premier League clubs accros
 ## Tactical Insights & Key Findings
 
 ### 1. Pressing Intensity vs Territorial Dominance ('PPDA' vs 'Field Tilt %') 
+
+![Premier League 2015/2016: Pressing and Territorial Dominance](pl_ppda_field_tilt.png)
+
+
+The four-quadrant distribution highlights clear tattical archetypes across the league:
+
+* **High Pressing & Territorial Dominance (Top-Right Quadrant):** Two distinct sub-profiles emerge. On one side, **Liverpool** (PPDA `2.20`, % Counterpress `24.17%`) and **Tottenham Hotspur** (`2.23`, Counterpress `23.50%`) exemplify relentless *gegenpressing* built around immediate ball recovery and counterpressing; on the other, **Manchester United** (Field Tilt `65.65%`), **Manchester City** (`64.36%`), and **Arsenal** (`61.01%`) pair organized pressing structures with sustained positional occupation of the attacking third (over `60–62` final-third entries per 90').
+* **Low/Mid-Block & Vertical Transitions (Bottom-Left Quadrant):** The standout case study is title-winning **Leicester City**. With a **Field Tilt of `43.41%`** and a **PPDA of `3.12`**, Claudio Ranieri's side deliberately conceded territorial control, defending in a compact mid-to-low block before exploiting vertical space immediately upon regaining possession. In the same quadrant—though with far lower offensive efficiency—sit more conservative sides such as **West Bromwich Albion** (PPDA `3.61`) and **Sunderland** (Field Tilt `37.56%`).
+
+---
+
+### 2. Spatial Geography of High Recoveries: Leicester City vs Thottenham Hotspur
+
+![Comparative Analysis of Ball Recovery Zone](pl_pressing_map_comparison.png)
+
+
+Comparing spatial distribution via *KDE heatmaps* two contrasting apporaches to out-of-possession defending in the attacking half (`x >= 60`):
+
+* **Thottenham Hotspur (`27.45` High Turnovers p90, `15.08` in the final third):** The heatmap displays pronounced desnity deep inside the final third (`x >= 80`) and across teh half-spaces, reflecting a **high defensive line** and **coordinated pressing triggers** against opponent center-backs and goalkeepers
+* **Leicester City (`26.79` High Turnovers p90, `14.53` in the final third):** Despite an higher PPDA and signifcantly lower Field Tilt, the *Foxes* post a **high-turnover volume** nearly matching *Spurs*, but concentrated closer to the halfway line and wide channels. Rather than chasing the ball carrrier into the opposition penalty area, Leicester **screened central passing lanes** to force turnovers in the mid-to-high transition zone in order to be able to launch **rapid vertical breaks**
+
+### Why Leicster City and Tottenham Hotspur?
+
+The two teams were selected for the spatial comparision because they emody two distinct, easily recognizable tactical identies in the 2016/2016 Premier League:
+
+* **Sharp Stylistic Constrast:** Pochettino's Tottenham operated, as seen, an aggressive **high press and a higher defensive line**, whereas Ranieri's title-winning Leicester paired a **compact mid-to-low block** with selective ball recoveries and **rapid vertical transitions**.
+* **Clear Visual & Scouting Value:** Plotting two sides with constrasting out-of-possession apporaches on the pitch makes it immediately intuitive to see *where* recoveries occour and how defensive positioning shapes transition opportunities.
+* **Consistency Across Metrics:** Both teams stand out in the season-log dataset -notably in the effective high turnovers and `npxG` generated within 12 seconds og high recovery - so the pitch comparision directly renforces the boarder findings of the project.
+
+---
+
+### 3. Transition Threat from High Turnovers
+
+![Quality of Offensive Transitions from High Turnovers](pl_high_turnovers_npxg(2).png)
+
+Pressing volume alone is incomplete without evaluating the shot quality created against an unsettled defense:
+
+* **Tottenham Hotspur (`24.33 npxG` from `232` shot-ending recoveries, `6.11` p90)** lead the league in offensive output within 12 seconds of high turnover, confirming that their immediate counterpressing translates directly into high-probability scoring chances.
+* **West Ham United (`23.57 npxG` from `198` shot-ending recoveries)** stands out as the sharpest tactical outlier: despite sitting in the lower-back quadrant (PPDA `3.40`, Field Tilt `47.14%`), the *Hammers* converted midifeld/attacking-third regains into rapid, high-yield tranisitions, outperforming far more possession-dominant sides such as **Manchester City (`23.08 npxG`)** and **Arsenal (`21.49 npxG`)**.
+* **Leicester City (`19.94 npxG` from `197` shot-ending recoveries, `5.18` p90)** rank comfortably inside the league's top-five teams for transition threat after high regains, showing that a selective mid-block can generate nearly as much shot quality in transition as the league's most positional sides.
+
+---
+
+## Repository Structure
+
+* `pl_2015_16_pressing_possession.ipynb` — End-to-end Jupyter/Colab notebook covering `statsbombpy` data ingestion, coordinate extraction, tactical metric computation, and visualization.
+* `team_pressing_metrics.csv` — Team-level pressing metrics (`PPDA`, `Field Tilt %`, `High Turnovers p90`, `% Counterpress`).
+* `team_full_tactical_profile.csv` — Full tactical dataset combining ball progression (`Passes/Carries into Final Third`) and high-turnover `npxG`.
+* `pl_ppda_field_tilt.png` — Four-quadrant scatter plot of *PPDA vs. Field Tilt %*.
+* `pl_pressing_map_comparison.png` — Side-by-side pitch KDE comparison (`mplsoccer`) between Leicester City and Tottenham Hotspur.
+* `pl_high_turnovers_npxg.png` — League ranking by cumulative `npxG` generated within 12 seconds of a high turnover.
+
+---
+
+## Methodological Limitations
+
+* **Event Data vs Tracking Data:** StatsBomb event data captures on-ball actions and direct pressing events (`Pressure`), but does not track the continuous off-ball coordinates of all 22 players. Consequently, inter-line compactness and off-ball passing-lane screening cannot be measured directly.
+* **Game-State Effects:** Metrics are aggregated across the full season without adjusting for scoreline or match each minute (teams leading late in matches naturally drop their defensive block, raising their PPDA).
