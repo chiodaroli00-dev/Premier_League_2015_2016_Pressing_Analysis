@@ -42,7 +42,7 @@ Comparing spatial distribution via *KDE heatmaps* two contrasting apporaches to 
 
 ### Why Leicster City and Tottenham Hotspur?
 
-The two teams were selected for the spatial comparision because they emody two distinct, easily recognizable tactical identies in the 2016/2016 Premier League:
+The two teams were selected for the spatial comparision because they embody two distinct, easily recognizable, tactical identies in the 2016/2016 Premier League:
 
 * **Sharp Stylistic Constrast:** Pochettino's Tottenham operated, as seen, an aggressive **high press and a higher defensive line**, whereas Ranieri's title-winning Leicester paired a **compact mid-to-low block** with selective ball recoveries and **rapid vertical transitions**.
 * **Clear Visual & Scouting Value:** Plotting two sides with constrasting out-of-possession apporaches on the pitch makes it immediately intuitive to see *where* recoveries occour and how defensive positioning shapes transition opportunities.
