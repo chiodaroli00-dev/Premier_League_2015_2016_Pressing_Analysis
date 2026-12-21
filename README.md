@@ -68,7 +68,7 @@ An interactive dashboard was created in order to analyze simultaneously two team
 
 As example, the opponent team choosed (Tottenham Hotspur) is far more dangerous in the last third than our team (Leicetster City) but, from an high-turnover point of view, the two teams equal theirselves. The player that will need most of our defense attention will be Harry Keane (with an average of 8.7 goal occasion created per match).
 
-
+![Example Of the Interactive Dashboard](Team Comparision.png)
 
 Explore the complete analysis in Google Colab:
 
@@ -83,7 +83,7 @@ Explore the complete analysis in Google Colab:
 * `pl_ppda_field_tilt.png` — Four-quadrant scatter plot of *PPDA vs. Field Tilt %*.
 * `pl_pressing_map_comparison.png` — Side-by-side pitch KDE comparison (`mplsoccer`) between Leicester City and Tottenham Hotspur.
 * `pl_high_turnovers_npxg.png` — League ranking by cumulative `npxG` generated within 12 seconds of a high turnover.
-
+* `Team Comparison.png` : An screenshot of the interactive dashboard that make possible a two-team comparison
 ---
 
 ## Methodological Limitations
