@@ -62,6 +62,19 @@ Pressing volume alone is incomplete without evaluating the shot quality created 
 
 ---
 
+## Interactive Dashboard
+
+An interactive dashboard was created in order to analyze simultaneously two teams. In addition, it has been added a top-4 list of the most dangerous palyers for the opponent team selected.
+
+As example, the opponent team choosed (Tottenham Hotspur) is far more dangerous in the last third than our team (Leicetster City) but, from an high-turnover point of view, the two teams equal theirselves. The player that will need most of our defense attention will be Harry Keane (with an average of 8.7 goal occasion created per match).
+
+
+
+Explore the complete analysis in Google Colab:
+
+[![Open in Colab]([https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/chiodaroli00-dev/Premier_League_2015_2016_Pressing_Analysis/blob/main/pl_2015_16_pressing_possession.ipynb#scrollTo=UqlaZktyRg5c)]
+
+
 ## Repository Structure
 
 * `pl_2015_16_pressing_possession.ipynb` — End-to-end Jupyter/Colab notebook covering `statsbombpy` data ingestion, coordinate extraction, tactical metric computation, and visualization.
