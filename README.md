@@ -83,7 +83,7 @@ Explore the complete analysis in Google Colab:
 * `pl_ppda_field_tilt.png` — Four-quadrant scatter plot of *PPDA vs. Field Tilt %*.
 * `pl_pressing_map_comparison.png` — Side-by-side pitch KDE comparison (`mplsoccer`) between Leicester City and Tottenham Hotspur.
 * `pl_high_turnovers_npxg.png` — League ranking by cumulative `npxG` generated within 12 seconds of a high turnover.
-* `Team Comparison.png` : An screenshot of the interactive dashboard that make possible a two-team comparison
+* `Team_Comparison.png` : An screenshot of the interactive dashboard that make possible a two-team comparison
 ---
 
 ## Methodological Limitations
