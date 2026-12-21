@@ -72,7 +72,7 @@ As example, the opponent team choosed (Tottenham Hotspur) is far more dangerous 
 
 Explore the complete analysis in Google Colab:
 
-[![Open in Colab]([https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/chiodaroli00-dev/Premier_League_2015_2016_Pressing_Analysis/blob/main/pl_2015_16_pressing_possession.ipynb#scrollTo=UqlaZktyRg5c)]
+[![Open in Colab](https://colab.research.google.com/github/chiodaroli00-dev/Premier_League_2015_2016_Pressing_Analysis/blob/main/pl_2015_16_pressing_possession.ipynb#scrollTo=69db8680)]
 
 
 ## Repository Structure
