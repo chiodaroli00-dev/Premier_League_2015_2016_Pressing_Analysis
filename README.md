@@ -20,7 +20,7 @@ This analysis evaluates the playing models of all 20 Premier League clubs accros
 
 ### 1. Pressing Intensity vs Territorial Dominance ('PPDA' vs 'Field Tilt %') 
 
-![Premier League 2015/2016: Pressing and Territorial Dominance](pl_ppda_field_tilt.png)
+![Premier League 2015/2016: Pressing and Territorial Dominance](img/pl_ppda_field_tilt.png)
 
 
 The four-quadrant distribution highlights clear tattical archetypes across the league:
@@ -32,7 +32,7 @@ The four-quadrant distribution highlights clear tattical archetypes across the l
 
 ### 2. Spatial Geography of High Recoveries: Leicester City vs Thottenham Hotspur
 
-![Comparative Analysis of Ball Recovery Zone](pl_pressing_map_comparison.png)
+![Comparative Analysis of Ball Recovery Zone](img/pl_pressing_map_comparison.png)
 
 
 Comparing spatial distribution via *KDE heatmaps* two contrasting apporaches to out-of-possession defending in the attacking half (`x >= 60`):
@@ -52,7 +52,7 @@ The two teams were selected for the spatial comparision because they embody two 
 
 ### 3. Transition Threat from High Turnovers
 
-![Quality of Offensive Transitions from High Turnovers](pl_high_turnovers_npxg.png)
+![Quality of Offensive Transitions from High Turnovers](img/pl_high_turnovers_npxg.png)
 
 Pressing volume alone is incomplete without evaluating the shot quality created against an unsettled defense:
 
@@ -68,7 +68,7 @@ An interactive dashboard was created in order to analyze simultaneously two team
 
 As example, the opponent team choosed (Tottenham Hotspur) is far more dangerous in the last third than our team (Leicetster City) but, from an high-turnover point of view, the two teams equal theirselves. The player that will need most of our defense attention will be Harry Keane (with an average of 8.7 goal occasion created per match).
 
-![Example Of the Interactive Dashboard](Team_Comparision.png)
+![Example Of the Interactive Dashboard](img/Team_Comparision.png)
 
 Explore the complete analysis in Google Colab:
 
